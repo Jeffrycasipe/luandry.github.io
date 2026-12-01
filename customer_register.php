@@ -93,7 +93,7 @@ a { display: block; margin-top: 15px; color: #0984e3; text-decoration: none; }
         <button type="submit" name="register">Register</button>
     </form>
 
-    <a href="index.php">Back to Login</a>
+    <a href="index.html">Back to Login</a>
 </div>
 
 </body>
