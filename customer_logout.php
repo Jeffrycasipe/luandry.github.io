@@ -6,6 +6,6 @@ session_unset();
 session_destroy();
 
 // Redirect to customer login page
-header("Location: index.php");
+header("Location: index.html");
 exit;
 ?>
